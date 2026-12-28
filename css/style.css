@@ -96,16 +96,19 @@ nav a[aria-current]::after {
 .contact:hover, .button:hover { background: #362772; transform: translateY(-2px); }
 footer {
   gap: 1.75rem;
+  justify-content: space-between;
   flex-wrap: wrap;
   padding: 2rem 0;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: .92rem;
 }
-footer span { margin-right: auto; }
 footer a { gap: .45rem; font-weight: 550; }
 footer span a { width: fit-content; min-height: 1.5rem; gap: .25rem; color: var(--accent); }
 footer span a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.footer-email { display: block; }
+.footer-email strong { display: block; color: var(--ink); }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: inherit; }
 
 /* Portada */
 .hero, .support {
@@ -330,6 +333,9 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
 .support p { max-width: 33rem; margin: 1.25rem auto 1.75rem; }
 .support a { margin: auto; }
 
+@media (max-width: 76rem) {
+  .footer-links { flex-basis: 100%; }
+}
 @media (max-width: 68rem) {
   .wrap { width: 92%; }
   .grid { gap: 1rem; }
@@ -352,9 +358,12 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   .hero h1 { font-size: 5.4vw; }
   .hero .button { margin-top: 1.35rem; font-size: .92rem; min-height: 2.75rem; }
   .hero { padding-block: 2rem; }
-  footer { gap: 1rem; }
-  footer span { flex-basis: 100%; }
-  footer > a:first-of-type { margin-right: auto; }
+  footer { gap: 1.25rem 1rem; }
+}
+@media (max-width: 50rem) {
+  footer { flex-direction: column; text-align: center; gap: 1rem 1.6rem; }
+  footer span a { margin-inline: auto; }
+  .footer-links { flex-basis: auto; }
 }
 @media (max-width: 46rem) {
   .masthead { flex-wrap: wrap; gap: .25rem .5rem; padding: 1rem 0; }
@@ -386,10 +395,6 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   .project h3 { font-size: 1.3rem; }
   .contact, nav a { font-size: .9rem; }
   .support { padding-block: 2.5rem; }
-  footer { justify-content: center; gap: .9rem 1.6rem; }
-  footer span { text-align: center; }
-  footer span a { margin-inline: auto; }
-  footer > a:first-of-type, footer a[href="#proyectos"] { flex-basis: 100%; justify-content: center; }
 }
 @media (max-width: 29rem) {
   .toolbar { display: flex; gap: .85rem; }
@@ -402,6 +407,7 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
 }
 @media (max-width: 23.5rem) {
   .wrap { width: calc(100% - 1.75rem); }
+  .footer-links a[href="#proyectos"] { flex-basis: 100%; justify-content: center; }
   #filtros button { padding-inline: .55rem; }
   .contact .icon { display: none; }
   .project { padding-inline: 1rem; }
