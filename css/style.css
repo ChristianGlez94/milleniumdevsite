@@ -104,6 +104,8 @@ footer {
 }
 footer span { margin-right: auto; }
 footer a { gap: .45rem; font-weight: 550; }
+footer span a { width: fit-content; min-height: 1.5rem; gap: .25rem; color: var(--accent); }
+footer span a:hover { text-decoration: underline; text-underline-offset: .2em; }
 
 /* Portada */
 .hero, .support {
@@ -350,6 +352,9 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   .hero h1 { font-size: 5.4vw; }
   .hero .button { margin-top: 1.35rem; font-size: .92rem; min-height: 2.75rem; }
   .hero { padding-block: 2rem; }
+  footer { gap: 1rem; }
+  footer span { flex-basis: 100%; }
+  footer > a:first-of-type { margin-right: auto; }
 }
 @media (max-width: 46rem) {
   .masthead { flex-wrap: wrap; gap: .25rem .5rem; padding: 1rem 0; }
@@ -359,9 +364,6 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   #filtros { order: 1; }
   .search { width: 45%; }
   #proyectos { padding-block: 2rem 2.5rem; }
-  footer { gap: 1rem; }
-  footer span { flex-basis: 100%; }
-  footer a:first-of-type { margin-right: auto; }
   .document { padding-top: 1.5rem; }
 }
 @media (max-width: 41rem) {
@@ -386,7 +388,8 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   .support { padding-block: 2.5rem; }
   footer { justify-content: center; gap: .9rem 1.6rem; }
   footer span { text-align: center; }
-  footer a:first-of-type, footer a[href="#proyectos"] { flex-basis: 100%; justify-content: center; }
+  footer span a { margin-inline: auto; }
+  footer > a:first-of-type, footer a[href="#proyectos"] { flex-basis: 100%; justify-content: center; }
 }
 @media (max-width: 29rem) {
   .toolbar { display: flex; gap: .85rem; }
