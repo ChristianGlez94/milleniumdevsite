@@ -271,7 +271,11 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
 }
 .actions .primary { color: var(--accent); font-weight: 700; font-size: .96rem; }
 .primary .icon { width: 1rem; stroke-width: 2.2; }
-.primary::after { content: ""; position: absolute; inset: 0; border-radius: 1.4rem; }
+.actions:not(.editions) .primary::after { content: ""; position: absolute; inset: 0; border-radius: 1.4rem; }
+.editions { column-gap: .5rem; }
+.editions a { font-size: .89rem; gap: .2rem; }
+.editions .icon { width: .95rem; }
+.editions .primary:hover { text-decoration: underline; text-underline-offset: .2em; }
 .actions a + a { position: relative; }
 .actions a:hover { color: #4622b2; }
 .actions a + a:hover { text-decoration: underline; text-underline-offset: .2em; }
@@ -330,6 +334,7 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   .project { padding: 1.15rem 1.15rem .5rem; gap: .88rem; }
   .project img { width: 3.6rem; height: 3.6rem; }
   .project h3 { font-size: 1.2rem; }
+  .editions .primary .icon { display: none; }
   .toolbar { gap: 1rem; }
 }
 @media (max-width: 57rem) {
@@ -381,7 +386,7 @@ h3 { font-size: 1.35rem; font-weight: 750; letter-spacing: -.035em; }
   .support { padding-block: 2.5rem; }
   footer { justify-content: center; gap: .9rem 1.6rem; }
   footer span { text-align: center; }
-  footer a:first-of-type { flex-basis: 100%; justify-content: center; }
+  footer a:first-of-type, footer a[href="#proyectos"] { flex-basis: 100%; justify-content: center; }
 }
 @media (max-width: 29rem) {
   .toolbar { display: flex; gap: .85rem; }
