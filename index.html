@@ -1,36 +1,219 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio - Millenium Dev</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apps y juegos para Android · MilleniumDev</title>
+  <meta name="description" content="Descubre los 11 proyectos de MilleniumDev para Android, abre sus fichas de Google Play y consulta la política de privacidad de cada uno.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://milleniumdevsite.onrender.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/m.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="catalogo.js"></script>
 </head>
 <body>
-    <header>
-        <h1>Millenium Dev</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="aplicaciones.html">Aplicaciones</a>
-            <a href="politica-privacidad.html">Política de Privacidad</a>
-            <a href="donar.html">Donar</a>
-        </nav>
-    </header>
-    <main>
-        <h2>Bienvenido a Millenium Dev</h2>
-        <p>
-            En <strong>Millenium Dev</strong> nos especializamos en el desarrollo de aplicaciones multiplataforma, combinando la más reciente tecnología en arquitectura web y móvil. 
-        </p>
-        <p>
-            Si necesitas ayuda para desarrollar tu sitio web personal, empresarial o una aplicación móvil, no dudes en contactarnos. ¡Estamos aquí para hacer realidad tus ideas!
-        </p>
-        <p>
-            Escríbenos a: 
-            <a href="mailto:milleniumdevmx@gmail.com">milleniumdevmx@gmail.com</a>
-        </p>
-    </main>
-    <footer>
-        <p>&copy; 2024 Millenium Dev</p>
-    </footer>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="wrap masthead">
+    <a href="./" class="brand" aria-label="MilleniumDev, inicio">
+      <img width="44" height="40" src="assets/m.svg" alt="">
+      <span>Millenium<span>Dev</span></span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#proyectos" aria-current="page">Proyectos</a>
+      <a href="politica-privacidad.html">Privacidad</a>
+      <a href="donar.html"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#heart"/></svg> Donar</a>
+    </nav>
+    <a href="mailto:milleniumdevmx@gmail.com" class="contact"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#mail"/></svg> Contacto</a>
+  </header>
+  <main class="wrap" id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <h1 id="titulo">Apps y juegos<br>para <span>Android</span></h1>
+        <a class="button" href="https://play.google.com/store/apps/dev?id=8886296741888715504"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#play"/></svg> Ver en Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+      </div>
+      <div class="art" aria-hidden="true">
+        <img src="assets/portada.webp" width="1706" height="922" alt="" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="proyectos" aria-labelledby="catalogo">
+      <div class="toolbar">
+        <h2 id="catalogo">Proyectos <span id="total" aria-hidden="true">11</span></h2>
+        <div id="filtros" role="group" aria-label="Filtrar por tipo" hidden>
+          <button type="button" data-type="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-type="apps" aria-pressed="false">Apps</button>
+          <button type="button" data-type="juegos" aria-pressed="false">Juegos</button>
+        </div>
+        <label class="search" hidden>
+          <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#search"/></svg>
+          <input type="search" id="buscar" placeholder="Buscar proyectos…" aria-label="Buscar proyectos">
+        </label>
+      </div>
+      <div class="sr-only" role="status" id="estado"></div>
+      <div class="grid">
+        <article class="project" data-type="juegos">
+          <img width="68" height="68" src="assets/iconos/sudokiva.webp" alt="">
+          <div>
+            <h3>Sudokiva</h3>
+            <span>Puzles</span>
+          </div>
+          <p>Resuelve sudokus con pistas paso a paso, seis niveles y un reto diario.</p>
+          <div class="actions">
+            <a class="primary" href="sudokiva.html" aria-label="Ver proyecto de Sudokiva">Ver proyecto <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#right"/></svg></a>
+            <a href="politica-privacidad-sudokiva.html" aria-label="Privacidad de Sudokiva"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/bruma.webp" alt="">
+          <div>
+            <h3>Bruma</h3>
+            <span>Bienestar</span>
+          </div>
+          <p>Combina lluvia, olas y otros sonidos para relajarte o dormir sin conexión.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=mx.bruma.sueno" aria-label="Google Play de Bruma">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-bruma.html" aria-label="Privacidad de Bruma"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/sortivio.webp" alt="">
+          <div>
+            <h3>Sortivio</h3>
+            <span>Herramientas</span>
+          </div>
+          <p>Sortea nombres, gira la ruleta y forma equipos con tus propias reglas.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=com.milleniumdev.sortivio" aria-label="Google Play de Sortivio">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-sortivio.html" aria-label="Privacidad de Sortivio"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/turno-al-dia.webp" alt="">
+          <div>
+            <h3>Turno al Día</h3>
+            <span>Productividad</span>
+          </div>
+          <p>Organiza tus turnos, registra horas de trabajo y comparte tu calendario.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=mx.turnoaldia" aria-label="Google Play de Turno al Día">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-turno-al-dia.html" aria-label="Privacidad de Turno al Día"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="juegos">
+          <img width="68" height="68" src="assets/iconos/un-mensaje-antes.webp" alt="">
+          <div>
+            <h3>Un mensaje antes</h3>
+            <span>Juego narrativo</span>
+          </div>
+          <p>Envía un mensaje al pasado y descubre cómo cambia el final de cada historia.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=mx.unmensajeantes" aria-label="Google Play de Un mensaje antes">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-un-mensaje-antes.html" aria-label="Privacidad de Un mensaje antes"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/cuentas-de-casa.webp" alt="">
+          <div>
+            <h3>Cuentas de casa</h3>
+            <span>Finanzas</span>
+          </div>
+          <p>Reparte gastos del hogar y consulta cuánto le toca pagar a cada persona.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=mx.cuentasdecasa" aria-label="Google Play de Cuentas de casa">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-cuentas-de-casa.html" aria-label="Privacidad de Cuentas de casa"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/viajero-a-cuba.webp" alt="">
+          <div>
+            <h3>Viajero a Cuba</h3>
+            <span>Viajes</span>
+          </div>
+          <p>Prepara tu viaje a Cuba y ten a mano tus documentos, recordatorios y código QR.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=cu.bitacora.viajes" aria-label="Google Play de Viajero a Cuba">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-viajero-a-cuba.html" aria-label="Privacidad de Viajero a Cuba"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/orbitiva.webp" alt="">
+          <div>
+            <h3>Orbitiva</h3>
+            <span>Trabajo</span>
+          </div>
+          <p>Compara ofertas de trabajo y prepara tu próxima conversación laboral.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=com.milleniumdev.orbitiva" aria-label="Google Play de Orbitiva">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-orbitiva.html#es" aria-label="Privacidad de Orbitiva"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="juegos">
+          <img width="68" height="68" src="assets/iconos/dados.webp" alt="">
+          <div>
+            <h3>Dados Virtuales</h3>
+            <span>Juegos de mesa</span>
+          </div>
+          <p>Lanza varios dados, conserva los que elijas y revisa tus últimas tiradas.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=com.milleniumdev.dados" aria-label="Google Play de Dados Virtuales">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-dados.html" aria-label="Privacidad de Dados Virtuales"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/tasas.webp" alt="">
+          <div>
+            <h3>Tasas Oficiales Cuba</h3>
+            <span>Finanzas</span>
+          </div>
+          <p>Consulta las tasas del Banco Central de Cuba y convierte importes entre monedas.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=com.milleniumdevmx.tasasoficialescuba" aria-label="Google Play de Tasas Oficiales Cuba">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-tasas.html" aria-label="Privacidad de Tasas Oficiales Cuba"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <article class="project" data-type="apps">
+          <img width="68" height="68" src="assets/iconos/sms.webp" alt="">
+          <div>
+            <h3>SMS Automático</h3>
+            <span>Comunicación</span>
+          </div>
+          <p>Lee y responde mensajes de texto o programa un SMS para enviarlo más tarde.</p>
+          <div class="actions">
+            <a class="primary" href="https://play.google.com/store/apps/details?id=mx.gob.ensenada.smsautomtico" aria-label="Google Play de SMS Automático">Google Play <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#external"/></svg></a>
+            <a href="politica-privacidad-sms.html" aria-label="Privacidad de SMS Automático"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#shield"/></svg> Privacidad</a>
+          </div>
+        </article>
+
+        <aside class="invitation">
+          <h3>¿Tienes un proyecto?</h3>
+          <p>También desarrollamos sitios web y aplicaciones móviles a medida.</p>
+          <a class="button" href="mailto:milleniumdevmx@gmail.com">Cuéntanos tu idea <svg class="icon" aria-hidden="true"><use href="assets/ui.svg#mail"/></svg></a>
+        </aside>
+      </div>
+      <div class="empty" hidden>
+        <h3>No hay coincidencias</h3>
+        <p>Prueba con otro nombre o cambia el filtro.</p>
+        <button type="button">Mostrar todos los proyectos</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© MilleniumDev</span>
+    <a href="mailto:milleniumdevmx@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#mail"/></svg> milleniumdevmx@gmail.com</a>
+    <a href="politica-privacidad.html">Privacidad</a>
+    <a href="donar.html">Donar</a>
+  </footer>
 </body>
 </html>

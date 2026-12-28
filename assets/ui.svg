@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="heart" viewBox="0 0 24 24">
+    <path d="M20.3 5.5a5.6 5.6 0 0 0-8 0L12 6l-.4-.5a5.6 5.6 0 1 0-8 8L12 21l8.3-7.6a5.6 5.6 0 0 0 0-7.9Z"/>
+  </symbol>
+  <symbol id="mail" viewBox="0 0 24 24">
+    <rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>
+  </symbol>
+  <symbol id="search" viewBox="0 0 24 24">
+    <circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5"/>
+  </symbol>
+  <symbol id="external" viewBox="0 0 24 24">
+    <path d="M5 19 19 5M6 5h13v13"/>
+  </symbol>
+  <symbol id="right" viewBox="0 0 24 24">
+    <path d="M4 12h16m-7-7 7 7-7 7"/>
+  </symbol>
+  <symbol id="shield" viewBox="0 0 24 24">
+    <path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Z"/><path d="m8.8 11.8 2.2 2.1 4.4-4.6"/>
+  </symbol>
+  <symbol id="play" viewBox="0 0 24 24">
+    <g stroke="none">
+      <path fill="#4285f4" d="M3 1.6q-.45.47-.45 1.45v17.9q0 .96.45 1.45L13.5 12Z"/>
+      <path fill="#34a853" d="M3 1.6Q3.85.7 5.25 1.5L17.4 8.4l-4 4Z"/>
+      <path fill="#ea4335" d="M3 22.4q.85.9 2.25.1l12.15-6.9-4-4Z"/>
+      <path fill="#fbbc04" d="m13 12 4-3.86 4.26 2.43q2.18 1.43 0 2.86L17 15.86Z"/>
+    </g>
+  </symbol>
+</svg>
