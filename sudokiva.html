@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sudokiva · Sudoku &amp; Logic | MilleniumDev</title>
+  <meta name="description" content="Sudoku para Android con retos diarios, pistas explicadas y sincronización opcional con Google Play Games. Cómo funciona Sudokiva y cómo gestionar tu progreso.">
+  <meta name="theme-color" content="#102445">
+  <link rel="canonical" href="https://milleniumdevsite.onrender.com/sudokiva.html">
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; color:#233d52; background:#f5faf9; font:1.04rem/1.58 system-ui,sans-serif }
+    header { background:linear-gradient(115deg,#102445 25%,#0a5164); color:white }
+    .wrap { width:min(68rem,90%); margin:auto }
+    nav, .hero, .brand { display:flex; align-items:center; justify-content:space-between; gap:1rem }
+    nav { padding:1.15rem 0; border-bottom:1px solid #ffffff42; flex-wrap:wrap; font-size:.96rem }
+    .brand { gap:.7rem; font-weight:650 }
+    a { color:#04645c; text-underline-offset:.23em; overflow-wrap:anywhere }
+    nav a { color:white; padding:.45rem 0; display:inline-block }
+    nav a+a { margin-left:1.25rem }
+    a:hover { text-decoration-thickness:2px }
+    a:focus-visible { outline:3px solid #db7422; outline-offset:.25rem }
+    .hero { padding:clamp(2rem,6vw,4rem) 0; flex-wrap:wrap }
+    h1 { margin:0; font-size:clamp(2.8rem,9vw,6rem); line-height:1.1; letter-spacing:-.055em }
+    .hero p { margin:.7rem 0 0; color:#85f7db; font-size:1.15rem; font-weight:550 }
+    .block { display:grid; grid-template-columns:repeat(3,1fr); width:clamp(8rem,20vw,12rem); gap:4px;
+      transform:rotate(5deg); margin:0 4% 0 0; font:600 clamp(1.2rem,3vw,2rem)/1 system-ui }
+    .block span { display:grid; place-items:center; aspect-ratio:1; border:1px solid #ffffff52; border-radius:14% }
+    .block .answer { color:#102445; background:#49e6c3; border:0 }
+    main { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr)); gap:2rem 6%; padding:2.6rem 0 }
+    article { scroll-margin-top:1rem; min-width:0 }
+    h2,h3 { color:#102445; letter-spacing:-.025em; line-height:1.25; text-wrap:balance }
+    h2 { font-size:1.85rem; margin:0 }
+    h3 { font-size:1.2rem; margin:1.6rem 0 .5rem }
+    p { margin:.8rem 0 }
+    .policy { display:inline-block; margin-top:.5rem; font-weight:650 }
+    footer { border-top:1px solid #b9d5d1; padding:1.5rem 0 2.5rem }
+    @media (max-width:36rem) {
+      .block { display:none }
+      article+article { border-top:1px solid #b9d5d1; padding-top:2rem }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Idioma / Language">
+        <span class="brand">
+          <svg width="28" height="28" viewBox="0 0 54 54" aria-hidden="true">
+            <path fill="#39e0c1" d="M7 0H50Q54 0 54 4V11Q54 15 50 15H15V20H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/>
+            <path fill="#fff" d="M39 20H48Q54 20 54 27V47Q54 54 47 54H4Q0 54 0 50V43Q0 39 4 39H39Z"/>
+          </svg>
+          MilleniumDev
+        </span>
+        <span><a href="#es">Español</a><a href="#en" lang="en">English</a></span>
+      </nav>
+      <div class="hero">
+        <div><h1>Sudokiva</h1><p lang="en">Sudoku &amp; Logic · Android</p></div>
+        <div class="block" aria-hidden="true">
+          <span>8</span><span>3</span><span>1</span>
+          <span>6</span><span class="answer">7</span><span>4</span>
+          <span>2</span><span>9</span><span>5</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <article id="es" lang="es">
+      <h2>¿Dónde va el 7?</h2>
+      <p>Sudokiva es un juego de sudoku para Android de MilleniumDev. Si te atascas, pide una pista para entender qué casillas puedes descartar y por qué. Practica en la Academia, prueba seis niveles de dificultad o resuelve el reto diario.</p>
+      <p>Puedes jugar sin conexión como invitado. Tus partidas y tus notas se guardan en el dispositivo.</p>
+      <h3>Tu progreso en Google Play Games</h3>
+      <p>Google puede iniciar sesión al abrir el juego. La sincronización es opcional. Si vinculas tu perfil, Sudokiva usa tu identificador de jugador para separar las partidas de cada perfil y muestra tu alias para que reconozcas la cuenta.</p>
+      <p>Para recuperar tu progreso en otro dispositivo, Sudokiva guarda y lee las partidas, las lecciones y las estadísticas en el espacio privado de la aplicación en Google Drive mediante Play Games. Este permiso no da acceso a tus demás archivos de Drive.</p>
+      <p>Sudokiva también envía tus logros y mejores tiempos válidos a Play Games para mostrar trofeos y clasificaciones. Tus ajustes de Play Games determinan quién puede verlos.</p>
+      <h3>Tú eliges cuándo sincronizar</h3>
+      <p>En <strong>Perfil</strong> puedes pausar la sincronización o cambiar el perfil de Play Games. Para borrar el progreso en línea, gestiona los datos de Sudokiva en los ajustes de Play Games. Borrar las partidas del teléfono deja intacta la copia en Google.</p>
+      <a class="policy" href="https://milleniumdevsite.onrender.com/politica-privacidad-sudokiva.html">Política de privacidad de Sudokiva</a>
+    </article>
+    <article id="en" lang="en">
+      <h2>Where does the 7 go?</h2>
+      <p>Sudokiva is a Sudoku game for Android by MilleniumDev. If you get stuck, ask for a hint to see which cells you can rule out and why. Practice in the Academy, explore six difficulty levels or solve the daily challenge.</p>
+      <p>You can play offline as a guest. Your games and pencil notes are saved on your device.</p>
+      <h3>Your progress in Google Play Games</h3>
+      <p>Google may sign you in when you open the game. Sync is optional. If you link your profile, Sudokiva uses your player ID to keep each profile’s games separate and shows your player name so you can recognize the account.</p>
+      <p>To restore your progress on another device, Sudokiva saves and reads your games, lessons and statistics in private app storage on Google Drive through Play Games. This permission gives Sudokiva no access to your other Drive files.</p>
+      <p>Sudokiva also sends achievements and eligible best times to Play Games for trophies and leaderboards. Your Play Games settings determine who can see them.</p>
+      <h3>You control when to sync</h3>
+      <p>Open <strong>Profile</strong> to pause sync or switch Play Games profiles. To delete online progress, manage Sudokiva’s data in Play Games settings. Deleting games on your phone leaves the copy with Google intact.</p>
+      <a class="policy" href="https://milleniumdevsite.onrender.com/politica-privacidad-sudokiva.html#en">Sudokiva privacy policy</a>
+    </article>
+  </main>
+  <footer class="wrap">MilleniumDev · Soporte / <span lang="en">Support</span> · <a href="mailto:milleniumdevmx@gmail.com">milleniumdevmx@gmail.com</a></footer>
+</body>
+</html>
